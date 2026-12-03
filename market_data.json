@@ -16744,7 +16744,7 @@
       "is_holiday": false,
       "taifex_close": 39308.08,
       "spot_volume_yi": 6946.61,
-      "margin_balance_yi": null,
+      "margin_balance_yi": 4301.72,
       "usd_twd": 32.935,
       "foreign_spot_yi": -296.28,
       "trust_spot_yi": 85.21,
@@ -16756,6 +16756,44 @@
       "foreign_opt_net_wan": 1.67,
       "small_taifex_retail_ratio": -10.96,
       "micro_taifex_retail_ratio": 54.45,
+      "tsm_adr_change_percent": 3.21
+    },
+    {
+      "date": "2026-11-28",
+      "is_holiday": true,
+      "taifex_close": null,
+      "spot_volume_yi": null,
+      "margin_balance_yi": null,
+      "usd_twd": null,
+      "foreign_spot_yi": null,
+      "trust_spot_yi": null,
+      "dealer_spot_yi": null,
+      "foreign_taifex_oi": null,
+      "top5_net_contracts": null,
+      "top10_net_contracts": null,
+      "pc_ratio_percent": null,
+      "foreign_opt_net_wan": null,
+      "small_taifex_retail_ratio": null,
+      "micro_taifex_retail_ratio": null,
+      "tsm_adr_change_percent": null
+    },
+    {
+      "date": "2026-11-29",
+      "is_holiday": true,
+      "taifex_close": null,
+      "spot_volume_yi": null,
+      "margin_balance_yi": null,
+      "usd_twd": null,
+      "foreign_spot_yi": null,
+      "trust_spot_yi": null,
+      "dealer_spot_yi": null,
+      "foreign_taifex_oi": null,
+      "top5_net_contracts": null,
+      "top10_net_contracts": null,
+      "pc_ratio_percent": null,
+      "foreign_opt_net_wan": null,
+      "small_taifex_retail_ratio": null,
+      "micro_taifex_retail_ratio": null,
       "tsm_adr_change_percent": null
     },
     {
@@ -16782,7 +16820,7 @@
       "is_holiday": false,
       "taifex_close": 41540.04,
       "spot_volume_yi": 10428.33,
-      "margin_balance_yi": null,
+      "margin_balance_yi": 4340.52,
       "usd_twd": 32.943,
       "foreign_spot_yi": 17.61,
       "trust_spot_yi": 245.84,
@@ -16794,14 +16832,14 @@
       "foreign_opt_net_wan": 1.51,
       "small_taifex_retail_ratio": -13.71,
       "micro_taifex_retail_ratio": 26.68,
-      "tsm_adr_change_percent": null
+      "tsm_adr_change_percent": 3.54
     },
     {
       "date": "2026-12-02",
       "is_holiday": false,
       "taifex_close": 41252.01,
       "spot_volume_yi": 10224.53,
-      "margin_balance_yi": null,
+      "margin_balance_yi": 4341.8,
       "usd_twd": 32.991,
       "foreign_spot_yi": -2.67,
       "trust_spot_yi": 49.14,
@@ -16813,7 +16851,7 @@
       "foreign_opt_net_wan": 1.42,
       "small_taifex_retail_ratio": -20.32,
       "micro_taifex_retail_ratio": 30.96,
-      "tsm_adr_change_percent": null
+      "tsm_adr_change_percent": -2.04
     },
     {
       "date": "2026-12-03",
