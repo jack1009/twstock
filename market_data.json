@@ -16889,7 +16889,7 @@
       "foreign_opt_net_wan": null,
       "small_taifex_retail_ratio": 0.0,
       "micro_taifex_retail_ratio": 0.0,
-      "tsm_adr_change_percent": NaN
+      "tsm_adr_change_percent": null
     },
     {
       "date": "2026-12-05",
