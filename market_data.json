@@ -16909,6 +16909,25 @@
       "small_taifex_retail_ratio": null,
       "micro_taifex_retail_ratio": null,
       "tsm_adr_change_percent": null
+    },
+    {
+      "date": "2026-12-07",
+      "is_holiday": false,
+      "taifex_close": 38886.28,
+      "spot_volume_yi": 6914.08,
+      "margin_balance_yi": null,
+      "usd_twd": 32.955,
+      "foreign_spot_yi": -107.07,
+      "trust_spot_yi": -67.25,
+      "dealer_spot_yi": -11.26,
+      "foreign_taifex_oi": -96978,
+      "top5_net_contracts": 34117,
+      "top10_net_contracts": 17017,
+      "pc_ratio_percent": 54.86,
+      "foreign_opt_net_wan": 1.31,
+      "small_taifex_retail_ratio": -14.99,
+      "micro_taifex_retail_ratio": 37.19,
+      "tsm_adr_change_percent": null
     }
   ]
 }
