@@ -17010,7 +17010,7 @@
       "is_holiday": false,
       "taifex_close": 36814.39,
       "spot_volume_yi": 6196.79,
-      "margin_balance_yi": null,
+      "margin_balance_yi": 4238.24,
       "usd_twd": 33.096,
       "foreign_spot_yi": -501.88,
       "trust_spot_yi": -97.16,
@@ -17022,7 +17022,7 @@
       "foreign_opt_net_wan": 1.71,
       "small_taifex_retail_ratio": -9.94,
       "micro_taifex_retail_ratio": 50.51,
-      "tsm_adr_change_percent": null
+      "tsm_adr_change_percent": 2.07
     }
   ]
 }
